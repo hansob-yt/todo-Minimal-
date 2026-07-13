@@ -1,0 +1,396 @@
+* {
+  font-family: Arial, Helvetica, sans-serif;
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  padding: 0;
+}
+::-webkit-scrollbar {
+  width: 0px;
+}
+
+/* main display style */
+.full-body {
+  background-color: #e9f3fd;
+}
+
+/* main header style */
+.full-header {
+  background-color: #4a3780;
+  color: white;
+  height: 222px;
+}
+.tasks-container {
+  width: 100%;
+  height: 470px;
+  display: flex;
+  justify-content: flex-start;
+  flex-direction: column;
+  align-items: center;
+}
+
+.top-nav {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  padding: 24px 16px;
+}
+.date {
+  display: flex;
+  gap: 8px;
+  font-weight: 600;
+  font-size: 16px;
+}
+.header-title {
+  display: flex;
+  justify-content: center;
+  padding: 24px 101px;
+  font-size: 30px;
+  line-height: 100%;
+  font-weight: 700;
+  text-wrap: nowrap;
+}
+
+/* main footer style */
+.full-footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  background-color: #e9f3fd;
+  padding: 24px 16px;
+}
+.completed-text {
+  position: relative;
+  top: -64px;
+  font-size: 16px;
+  font-weight: 600;
+  margin: 16px;
+}
+.completed,
+.pending-tasks {
+  display: flex;
+  flex-direction: column;
+  border: 16px;
+  max-width: 358px;
+  min-width: 350px;
+  margin: 16px;
+  height: 242px;
+  overflow: auto;
+  background-color: white;
+  position: relative;
+  top: -64px;
+  border-radius: 16px;
+}
+.c-text,
+.p-text {
+  flex-shrink: 0;
+  font-size: 16px;
+  font-weight: 600;
+  max-width: 170px;
+  white-space: normal;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+.p-tasks,
+.c-tasks {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  border-bottom: 1px solid #e0e0e0;
+}
+.p-icon-circle,
+.c-icon-circle {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: flex;
+  flex-shrink: 0;
+  justify-content: center;
+  align-items: center;
+}
+.p-icon,
+.c-icon {
+  width: 24px;
+  height: 24px;
+}
+.c-title,
+.p-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+}
+.edit-box {
+  margin-left: auto;
+  display: flex;
+  gap: 8.67px;
+}
+.edit-icon,
+.delete-icon {
+  width: 20px;
+  height: 20px;
+}
+.c-text {
+  text-decoration: line-through;
+  opacity: 0.5;
+}
+.c-icon-circle {
+  opacity: 0.5;
+}
+.new-task-button,
+.save-button {
+  width: 100%;
+  margin: 16px 24px;
+  height: 56px;
+  color: white;
+  background-color: #4a3780;
+  border-radius: 50px;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+/*  */
+/* new task modal styles */
+
+/* new task modal header */
+.new-task-header,
+.edit-task-header {
+  background-color: #4a3780;
+  color: white;
+  height: 96px;
+}
+.new-task-top-nav,
+.edit-task-top-nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 96px;
+}
+.new-task-header-title,
+.edit-task-header-title {
+  font-size: 16px;
+  line-height: 100%;
+  font-weight: 600;
+}
+.exit-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: none;
+  border-radius: 50%;
+  position: absolute;
+  background-color: white;
+  left: 16px;
+  cursor: pointer;
+  width: 48px;
+  height: 48px;
+}
+.exit-button {
+  width: 24px;
+  height: 24px;
+}
+/* new task modal footer */
+.new-task-footer,
+.edit-task-footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  background-color: #e9f3fd;
+  padding: 24px 16px;
+}
+.new-task-content,
+.edit-task-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  width: 100%;
+}
+/* task title input styles */
+.new-task-input,
+.edit-task-input {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 78px;
+  justify-content: center;
+  gap: 8px;
+}
+.new-task-title-text,
+.edit-task-title-text {
+  font-size: 14px;
+  font-weight: 600;
+}
+.new-task-title-input,
+.edit-task-title-input {
+  width: 100%;
+  height: 55px;
+  border: 1px solid #c4c4c4;
+  border-radius: 6px;
+  padding: 18px 16px;
+  font-size: 14px;
+}
+/* new task catagory styles */
+.new-task-catagory,
+.edit-task-catagory {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  height: 48px;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 24px;
+}
+.new-task-catagory-text,
+.edit-task-catagory-text {
+  font-size: 14px;
+  font-weight: 600;
+}
+.new-task-catagory-icon,
+.edit-task-catagory-icon {
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+  align-items: center;
+}
+.study-icon,
+.event-icon,
+.fitness-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 2px solid white;
+}
+.study-icon {
+  background-color: #dbecf6;
+}
+.event-icon {
+  background-color: #e7e2f3;
+}
+.fitness-icon {
+  background-color: #fef5d3;
+}
+.fitness-svg,
+.event-svg,
+.study-svg {
+  width: 24px;
+  height: 24px;
+}
+/* new task date and time style */
+.new-task-date-and-time,
+.edit-task-date-and-time {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  height: 78px;
+  justify-content: center;
+  gap: 8px;
+}
+.new-task-date,
+.new-task-time,
+.edit-task-date,
+.edit-task-time {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 78px;
+  gap: 8px;
+}
+.new-task-date-text,
+.new-task-time-text,
+.edit-task-date-text,
+.edit-task-time-text {
+  font-size: 14px;
+  font-weight: 600;
+}
+.new-task-date-input,
+.new-task-time-input,
+.edit-task-date-input,
+.edit-task-time-input {
+  width: 100%;
+  height: 55px;
+  border: 1px solid #c4c4c4;
+  border-radius: 6px;
+  padding: 18px 16px;
+  font-size: 14px;
+}
+.new-task-date-input,
+.edit-task-date-input {
+  background-image: url("../assets/icon=calendar.svg");
+  background-repeat: no-repeat;
+  background-position: right 16px center;
+  background-size: 20px 20px;
+}
+.new-task-time-input,
+.edit-task-time-input {
+  background-image: url("../assets/icon=clock.svg");
+  background-repeat: no-repeat;
+  background-position: right 16px center;
+  background-size: 20px 20px;
+}
+.new-task-note,
+.edit-task-note {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 200px;
+  gap: 8px;
+}
+.new-task-note-text,
+.edit-task-note-text {
+  font-size: 14px;
+  font-weight: 600;
+}
+.new-task-note-input,
+.edit-task-note-input {
+  width: 100%;
+  height: 177px;
+  border: 1px solid #c4c4c4;
+  border-radius: 6px;
+  padding: 18px 16px;
+  font-size: 16px;
+  resize: none;
+}
+/* new task modal display control */
+.new-task-modal {
+  display: none;
+}
+
+/* Full body display control */
+/* .full-body {
+  display: none;
+}  */
+/* Edit task diplay control */
+.edit-task-modal {
+  display: none;
+}
+.show {
+  display: contents;
+}
+.hide {
+  display: none;
+}
+
+/* animation when completing */
+.task-completing {
+  opacity: 0;
+  transform: translateX(30px);
+  transition: all 1s ease;
+}
+
+/* animation when pending again */
+.task-pending {
+  opacity: 0;
+  transform: translateX(-30px);
+  transition: all 1s ease;
+}
+
+/* catagory color change */

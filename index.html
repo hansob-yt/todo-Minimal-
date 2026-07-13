@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <link rel="stylesheet" href="./src/style.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>todoapp(mobile)</title>
+  </head>
+  <body>
+    <!-- ** first page ** -->
+    <div class="full-body">
+      <div class="full-header">
+        <div class="top-nav">
+          <div class="date">
+            <div class="monthDate"></div>
+            <div class="dayDate"></div>
+            <div class="yearDate"></div>
+          </div>
+        </div>
+        <div class="header-title">My Todo List</div>
+      </div>
+      <div class="full-footer">
+        <div class="tasks-container">
+          <div class="pending-tasks"></div>
+
+          <p class="completed-text">Completed</p>
+
+          <div div class="completed">
+            <div class="completed-tasks"></div>
+          </div>
+        </div>
+        <button class="new-task-button">Add New Task</button>
+      </div>
+    </div>
+    <!-- ** new task modal page ** -->
+    <div class="new-task-modal">
+      <!-- new task modal header -->
+      <div class="new-task-header">
+        <div class="new-task-top-nav">
+          <button class="exit-icon">
+            <img src="./assets/Close X.svg" alt="exit" class="exit-button" />
+          </button>
+          <div class="new-task-header-title">Add New Task</div>
+        </div>
+      </div>
+      <!-- new task modal footer -->
+      <div class="new-task-footer">
+        <div class="new-task-content">
+          <!-- title input -->
+          <div class="new-task-input">
+            <label for="new-task-title" class="new-task-title-text"
+              >Task Title</label
+            >
+            <input
+              type="text"
+              id="new-task-title"
+              class="new-task-title-input"
+              placeholder="Task Title"
+            />
+          </div>
+          <!-- catagory -->
+          <div class="new-task-catagory">
+            <div class="new-task-catagory-text">Catagory</div>
+            <div class="new-task-catagory-icon">
+              <div class="study-icon">
+                <img
+                  src="./assets/catagory-list-line.svg"
+                  alt="Study"
+                  class="study-svg"
+                />
+              </div>
+              <div class="event-icon">
+                <img
+                  src="./assets/catagory-calendar-event-fill.svg"
+                  alt="Event"
+                  class="event-svg"
+                />
+              </div>
+              <div class="fitness-icon">
+                <img
+                  src="./assets/catagory-trophy-line.svg"
+                  alt="Fitness"
+                  class="fitness-svg"
+                />
+              </div>
+            </div>
+          </div>
+          <!-- date and time  -->
+          <div class="new-task-date-and-time">
+            <div class="new-task-date">
+              <div class="new-task-date-text">Date</div>
+              <input
+                type="text"
+                class="new-task-date-input"
+                placeholder="Date"
+                maxlength="10"
+              />
+            </div>
+            <div class="new-task-time">
+              <div class="new-task-time-text">Time</div>
+              <input
+                type="text"
+                class="new-task-time-input"
+                placeholder="Time"
+                maxlength="5"
+              />
+            </div>
+          </div>
+          <!-- notes input -->
+          <div class="new-task-note">
+            <div class="new-task-note-text">Notes</div>
+            <textarea
+              class="new-task-note-input"
+              rows="4"
+              cols="50"
+              placeholder="Notes"
+            ></textarea>
+          </div>
+          <!-- save button -->
+          <button class="save-button">Save</button>
+        </div>
+      </div>
+    </div>
+    <!-- ** edit task modal page ** -->
+    <div class="edit-task-modal">
+      <!-- edit task modal header -->
+      <div class="edit-task-header">
+        <div class="edit-task-top-nav">
+          <button class="exit-icon">
+            <img src="./assets/Close X.svg" alt="exit" class="exit-button" />
+          </button>
+          <div class="edit-task-header-title">Edit Task</div>
+        </div>
+      </div>
+      <!-- new task modal footer -->
+      <div class="edit-task-footer">
+        <div class="edit-task-content">
+          <!-- title input -->
+          <div class="edit-task-input">
+            <label for="new-task-title" class="edit-task-title-text"
+              >Task Title</label
+            >
+            <input
+              type="text"
+              id="new-task-title"
+              class="edit-task-title-input"
+              placeholder="Task Title"
+            />
+          </div>
+          <!-- catagory -->
+          <div class="edit-task-catagory">
+            <div class="edit-task-catagory-text">Catagory</div>
+            <div class="edit-task-catagory-icon">
+              <div class="study-icon">
+                <img
+                  src="./assets/catagory-list-line.svg"
+                  alt="Study"
+                  class="study-svg"
+                />
+              </div>
+              <div class="event-icon">
+                <img
+                  src="./assets/catagory-calendar-event-fill.svg"
+                  alt="Event"
+                  class="event-svg"
+                />
+              </div>
+              <div class="fitness-icon">
+                <img
+                  src="./assets/catagory-trophy-line.svg"
+                  alt="Fitness"
+                  class="fitness-svg"
+                />
+              </div>
+            </div>
+          </div>
+          <!-- date and time  -->
+          <div class="edit-task-date-and-time">
+            <div class="edit-task-date">
+              <div class="edit-task-date-text">Date</div>
+              <input
+                type="text"
+                class="edit-task-date-input"
+                placeholder="Date"
+                maxlength="10"
+              />
+            </div>
+            <div class="edit-task-time">
+              <div class="edit-task-time-text">Time</div>
+              <input
+                type="text"
+                class="edit-task-time-input"
+                placeholder="Time"
+                maxlength="5"
+              />
+            </div>
+          </div>
+          <!-- notes input -->
+          <div class="edit-task-note">
+            <div class="edit-task-note-text">Notes</div>
+            <textarea
+              class="edit-task-note-input"
+              rows="4"
+              cols="50"
+              placeholder="Notes"
+            ></textarea>
+          </div>
+          <!-- save button -->
+          <button class="save-button">Save</button>
+        </div>
+      </div>
+    </div>
+    <script src="./src/main.js"></script>
+    <script src="./src/test.js"></script>
+    <script src="./src/modal.js"></script>
+  </body>
+</html>
